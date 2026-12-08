@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import JobCard from "../components/JobCard";
 
-export default function FindServices({ jobs, onAccept, requests, profile }) {
+export default function FindServices({ jobs, onAccept, requests, profile, saved, onToggleSave }) {
   const [search, setSearch] = useState("");
   const [location, setLocation] = useState("All");
   const filtered = useMemo(() => jobs.filter((job) => {
@@ -24,7 +24,7 @@ export default function FindServices({ jobs, onAccept, requests, profile }) {
       </div>
       <div className="results-line">{filtered.length} service requests found</div>
       <div className="jobs-grid">
-        {filtered.map((job) => <JobCard key={job.id} job={job} onAccept={onAccept} requests={requests} profile={profile} />)}
+        {filtered.map((job) => <JobCard key={job.id} job={job} onAccept={onAccept} requests={requests} profile={profile} saved={saved} onToggleSave={onToggleSave} />)}
       </div>
       {filtered.length === 0 && <div className="empty-state">No service requests match that search.</div>}
     </section>
