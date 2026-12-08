@@ -69,7 +69,7 @@ export default function App() {
       <Navbar />
       <main className="page-container">
         <Routes>
-          <Route path="/" element={<Home jobs={jobs} />} />
+          <Route path="/" element={<Home jobs={jobs} onAccept={requestToAccept} requests={requests} profile={profile} />} />
           <Route path="/jobs" element={<FindJobs jobs={jobs} onAccept={requestToAccept} requests={requests} profile={profile} />} />
           <Route path="/services" element={<FindServices jobs={jobs} onAccept={requestToAccept} requests={requests} profile={profile} />} />
           <Route path="/post" element={<PostOpportunity onAddJob={addJob} profile={profile} />} />

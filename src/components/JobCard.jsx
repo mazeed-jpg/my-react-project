@@ -7,6 +7,7 @@ export default function JobCard({ job, onAccept, requests = [], profile }) {
   );
 
   function handleAccept() {
+    if (!onAccept) return;
     const result = onAccept(job.id);
     setNotice(result.message);
   }

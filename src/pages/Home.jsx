@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import JobCard from "../components/JobCard";
 
-export default function Home({ jobs }) {
+export default function Home({ jobs, onAccept, requests, profile }) {
   const recentJobs = jobs.slice(0, 3);
 
   return (
@@ -44,7 +44,7 @@ export default function Home({ jobs }) {
           <Link className="text-link" to="/jobs">View all →</Link>
         </div>
         <div className="jobs-grid">
-          {recentJobs.map((job) => <JobCard key={job.id} job={job} />)}
+          {recentJobs.map((job) => <JobCard key={job.id} job={job} onAccept={onAccept} requests={requests} profile={profile} />)}
         </div>
       </section>
     </>
