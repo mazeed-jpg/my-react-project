@@ -52,8 +52,6 @@ button{cursor:pointer}
 .card-bottom{padding-top:12px}
 .price{font-size:16px;color:#fff}
 .card-bottom p{margin:4px 0 0}
-.footer{border-top:1px solid #29263a;padding:25px max(20px,calc((100% - 1120px)/2));display:flex;justify-content:space-between;gap:12px;color:#d5d1e2;font-size:12px}
-.footer p{margin:0}
 .page-section{padding-top:55px}
 .page-title{font-size:48px;margin:12px 0}
 .page-intro{margin-top:0}
@@ -82,4 +80,4 @@ button{cursor:pointer}
 .status-pill.declined{background:#422936;color:#f2a8bd}
 .approved-contact{font-size:12px;color:#a9e4c4!important}
 @media(max-width:800px){.hero{grid-template-columns:1fr;gap:30px;padding:55px 0}.jobs-grid{grid-template-columns:repeat(2,1fr)}.choice-grid{grid-template-columns:1fr 1fr}.nav-links{gap:12px}}
-@media(max-width:560px){.page-container{width:min(100% - 28px,1120px)}.nav-inner{align-items:flex-start;flex-direction:column;gap:12px}.nav-links{width:100%;overflow-x:auto;padding-bottom:5px}.nav-links a{white-space:nowrap}.hero h1{letter-spacing:-2px}.choice-grid,.jobs-grid,.dashboard-grid{grid-template-columns:1fr}.filters{flex-direction:column}.filters select{max-width:none}.form-row{grid-template-columns:1fr}.footer{flex-direction:column}.page-title{font-size:38px}}
+@media(max-width:560px){.page-container{width:min(100% - 28px,1120px)}.nav-inner{align-items:flex-start;flex-direction:column;gap:12px}.nav-links{width:100%;overflow-x:auto;padding-bottom:5px}.nav-links a{white-space:nowrap}.hero h1{letter-spacing:-2px}.choice-grid,.jobs-grid,.dashboard-grid{grid-template-columns:1fr}.filters{flex-direction:column}.filters select{max-width:none}.form-row{grid-template-columns:1fr}.page-title{font-size:38px}}

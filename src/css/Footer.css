@@ -1,0 +1,18 @@
+.footer{border-top:1px solid #29263a;padding:48px max(20px,calc((100% - 1120px)/2)) 22px;margin-top:48px;color:#d5d1e2;font-size:13px}
+.footer p{margin:6px 0}
+.footer .muted{color:#aaa7bb}
+.footer-grid{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:32px}
+.footer-logo{font:800 25px Manrope,sans-serif;letter-spacing:-1.5px;color:#fff}
+.footer-logo span{color:#a99aff}
+.footer nav{display:flex;flex-direction:column;gap:10px}
+.footer h4{margin:0 0 4px;color:#fff;font-size:13px}
+.footer nav a,.footer-mail{color:#aaa7bb;transition:.2s}
+.footer nav a:hover,.footer-mail:hover{color:#fff}
+.footer-mail{display:inline-block;margin:6px 0 12px}
+.socials{display:flex;gap:10px}
+.socials a{width:38px;height:38px;border:1px solid #39344e;border-radius:50%;display:grid;place-items:center;color:#d8d3e8;transition:.2s}
+.socials a:hover{background:#9b87ff;border-color:#9b87ff;color:#17132b}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:32px;padding-top:18px;border-top:1px solid #29263a;color:#aaa7bb}
+.to-top{background:transparent;border:1px solid #39344e;border-radius:8px;color:#d8d3e8;padding:7px 12px;font-size:12px;transition:.2s}
+.to-top:hover{background:#242137;color:#fff}
+@media(max-width:700px){.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
